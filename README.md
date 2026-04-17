@@ -5,12 +5,11 @@ from the current index (M, N, O, P) to the future index (P, R, S) over a 4-week 
 
 **Methodology:**
 1. Data Collection - Pulled REIT price data using quantmod (Yahoo Finance) and computed weekly adjusted returns (Dec 2023 – Dec 2025)
-- Derived:
     - Expected returns (μ)
     - Covariance matrix (Σ)
 2. Benchmark Construction - Built market-cap weighted benchmarks, and created a blended benchmark path over 5 time points (t = 4 → 0 weeks)
- - Current index (M, N, O, P)
- - Future index (P, R, S)
+     - Current index (M, N, O, P)
+     - Future index (P, R, S)
 3. Optimization Model - At each time step, solved:
   a. Objective: Minimize tracking error relative to blended benchmark
   b. Constraints: Fully invested:
@@ -32,8 +31,8 @@ optimal portfolio weights evolve dynamically in response to changes in benchmark
 returns. Overall, this approach provides a structured and efficient method for managing reconstitution risk while maintaining performance 
 relative to a shifting benchmark.
 
-**Skills Used: ** 
+**Skills Used**
 - R (quantmod, PerformanceAnalytics, CVXR)
 - Portfolio optimization & financial modeling
 - Time series analysis
-- Creat
+- Create report on findings
